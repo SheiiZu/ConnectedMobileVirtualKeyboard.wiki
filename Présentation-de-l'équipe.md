@@ -21,4 +21,4 @@ batchs.
 &nbsp;&nbsp;&nbsp;**\+** Organisé, qualité rédactionnelle/structurée, esprit d'équipe : ne pas hésiter à me solliciter en cas de besoin  
 &nbsp;&nbsp;&nbsp;**\-**  Tendance à dire de manière franche ma pensée, pouvant blesser les âmes sensibles
 
-## Alexis GODEFROY
+## \#2 Alexis GODEFROY
