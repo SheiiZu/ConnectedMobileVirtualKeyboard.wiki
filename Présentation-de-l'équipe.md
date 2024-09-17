@@ -15,7 +15,7 @@ batchs.
 
 ### Moyens de communication privilégiés
 - Officiels : Courriel UQAC, GitHub, rencontre en présentiel
-- Privé + équipe : Discord, courriel perso
+- Réservé privé + équipe : Discord, courriel perso
 
 ### Caractéristique ou spécialité pour le travail en équipe
 + Organisé, qualité rédactionnelle/structurée, esprit d'équipe : ne pas hésiter à me solliciter en cas de besoin
