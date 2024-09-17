@@ -1,4 +1,4 @@
-Bienvenue sur le wiki du projet !
+## Bienvenue sur le wiki du projet !
 
 Ici, vous aurez plusieurs pages : 
 
