@@ -9,13 +9,13 @@ batchs.
 - Module Java Android en 2021, dans le cadre de mon Diplôme Universitaire de Technologie en Informatique.
 
 ### Objectifs personnels
-Approfondir mes connaissances du développement Android en découvrant Kotlin
-Gagner en qualité et en efficacité dans la création de projets Android tout en produisant une application utile à la recherche
-Profiter de la puissance de l'univers Android pour gagner un outil me facilitant le développement une activité indépendante
+- Approfondir mes connaissances du développement Android en découvrant Kotlin
+- Gagner en qualité et en efficacité dans la création de projets Android tout en produisant une application utile à la recherche
+- Profiter de la puissance de l'univers Android pour gagner un outil me facilitant le développement une activité indépendante
 
 ### Moyens de communication privilégiés
-Officiels : Courriel UQAC, GitHub, rencontre en présentiel
-Privé + équipe : Discord, courriel perso
+- Officiels : Courriel UQAC, GitHub, rencontre en présentiel
+- Privé + équipe : Discord, courriel perso
 
 ### Caractéristique ou spécialité pour le travail en équipe
 + Organisé, qualité rédactionnelle/structurée, esprit d'équipe : ne pas hésiter à me solliciter en cas de besoin
