@@ -1,6 +1,6 @@
 ## Steven LAVILLE
 ### Compétences techniques utiles au projet
-Développeur Java expérimenté, ayant déjà participé à des projets Android. Fortement habitué à l'utilisation de GitLab et GitHub, aux bases de données PostgreSQL et MySQL, aux langages Shell, à Linux et Windows, à Office et à documenter ce qui est créé, ainsi que de l'approche "concevoir d'abord" puis tester ensuite. J'ai aussi des facilités dans la conception et la présentation orale et écrite de projets.
+Développeur Java expérimenté, ayant déjà participé à des projets Android. Fortement habitué à l'utilisation de GitLab et GitHub, aux bases de données PostgreSQL et MySQL, aux langages Shell, à Linux et Windows, à Office et à documenter ce qui est créé, ainsi que de l'approche "concevoir d'abord" puis tester ensuite. J'ai aussi des facilités dans la conception, la présentation orale et écrite de projets.
 
 ### Expériences
 - Actuel alternant au siège d'une administration publique en France depuis 2022, principalement du développement d'APIs, de services métiers et de
