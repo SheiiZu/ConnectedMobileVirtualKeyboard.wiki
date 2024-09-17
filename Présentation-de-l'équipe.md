@@ -19,6 +19,6 @@ batchs.
 
 ### Caractéristique ou spécialité pour le travail en équipe
 **\+** Organisé, qualité rédactionnelle/structurée, esprit d'équipe : ne pas hésiter à me solliciter en cas de besoin  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp**\-** Tendance à dire de manière franche ma pensée, pouvant blesser les âmes sensibles
+&nbsp;&nbsp;&nbsp;**\-** Tendance à dire de manière franche ma pensée, pouvant blesser les âmes sensibles
 
 ## Alexis GODEFROY
