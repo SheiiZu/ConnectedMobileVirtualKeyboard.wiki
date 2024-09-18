@@ -42,4 +42,4 @@ Développeur de site web via Symfony, j'ai déjà une grande première expérien
 
 ### Caractéristique ou spécialité pour le travail en équipe
 &nbsp;&nbsp;&nbsp;**\+**  Responsable (fait toujours le travail), Flexible je m'adapte facilement, Réactif : répond et aide rapidement
-&nbsp;&nbsp;&nbsp;**\-**  Peut être "irritant" avec les gens qui ne travail pas et ne font pas d'effort de juste essayer 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**\-**  Peut être "irritant" avec les gens qui ne travail pas et ne font pas d'effort de juste essayer 
