@@ -11,7 +11,7 @@ batchs.
 ### Objectifs personnels
 - Approfondir mes connaissances du développement Android en découvrant Kotlin
 - Gagner en qualité et en efficacité dans la création de projets Android tout en produisant une application utile à la recherche
-- Profiter de la puissance de l'univers Android pour gagner un outil me facilitant le développement une activité indépendante
+- Profiter de la puissance de l'univers Android pour gagner un outil me facilitant le développement d'une activité indépendante
 
 ### Moyens de communication privilégiés
 - Officiels : Courriel UQAC, GitHub, rencontre en présentiel
