@@ -1,4 +1,5 @@
 ## Connected mobile virtual keyboard
+
 ### Concept général
 
 ### Caractéristiques principales (fonctionnalités)
