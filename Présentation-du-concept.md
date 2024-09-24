@@ -1,4 +1,5 @@
 ## Connected mobile virtual keyboard
+Real wireless keyboard
 
 ### Concept général
 
