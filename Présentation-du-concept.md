@@ -12,45 +12,45 @@ Il existe déjà des concurrents et le but ici est de les présenter. En premier
 
 ### Public cible
 Protopersona 1 : Thomas  
-•	Nom : Thomas Leblanc
-•	Âge : 28 ans
-•	Localisation : Paris, France
-•	Diplôme : Master en Informatique (École d’ingénieurs)
-•	Job : Développeur freelance (Fullstack, mobile, et web)
-•	Famille : Célibataire, vit seul, pas d’enfants
+* •	Nom : Thomas Leblanc
+* •	Âge : 28 ans
+* •	Localisation : Paris, France
+* •	Diplôme : Master en Informatique (École d’ingénieurs)
+* •	Job : Développeur freelance (Fullstack, mobile, et web)
+* •	Famille : Célibataire, vit seul, pas d’enfants
  Objectifs :  
-•	Utiliser son smartphone comme clavier pour coder ou prendre des notes rapidement sans avoir accès à un clavier physique.
-•	Simplifier la connexion entre ses appareils pour être productif même en déplacement.
+* •	Utiliser son smartphone comme clavier pour coder ou prendre des notes rapidement sans avoir accès à un clavier physique.
+* •	Simplifier la connexion entre ses appareils pour être productif même en déplacement.
  Comportement :  
-•	Participe souvent à des hackathons et se déplace fréquemment pour des rendez-vous clients.
-•	Utilise régulièrement des outils techniques pour coder, mais il se retrouve parfois sans clavier physique.
-•	Aime les solutions technologiques innovantes qui lui permettent de travailler efficacement, même dans des environnements contraignants.
+* •	Participe souvent à des hackathons et se déplace fréquemment pour des rendez-vous clients.
+* •	Utilise régulièrement des outils techniques pour coder, mais il se retrouve parfois sans clavier physique.
+* •	Aime les solutions technologiques innovantes qui lui permettent de travailler efficacement, même dans des environnements contraignants.
 Frustrations :  
-•	Configuration trop complexe à mettre en place.
-•	Latence entre le clavier virtuel et l'ordinateur, ralentissant son travail.
-•	Compatibilité limitée avec ses outils de développement.
-•	Manque de fonctionnalités avancées comme les raccourcis clavier personnalisés.  
+* •	Configuration trop complexe à mettre en place.
+* •	Latence entre le clavier virtuel et l'ordinateur, ralentissant son travail.
+* •	Compatibilité limitée avec ses outils de développement.
+* •	Manque de fonctionnalités avancées comme les raccourcis clavier personnalisés.  
 
 
  Protopersona 2 : Sophie  
-•	Nom : Sophie Martin
-•	Âge : 35 ans
-•	Localisation : Lyon, France
-•	Diplôme : BTS Assistant de Gestion PMEPMI
-•	Job : Assistante administrative dans une PME
-•	Famille : Mariée, mère de deux enfants (7 et 4 ans)
+* •	Nom : Sophie Martin
+* •	Âge : 35 ans
+* •	Localisation : Lyon, France
+* •	Diplôme : BTS Assistant de Gestion PMEPMI
+* •	Job : Assistante administrative dans une PME
+* •	Famille : Mariée, mère de deux enfants (7 et 4 ans)
  Objectifs :  
-•	Rester productive lors des déplacements ou des réunions en utilisant son smartphone comme clavier pour saisir des données rapidement.
-•	Simplifier son flux de travail lors de télétravail ou de réunions hors du bureau.
+* •	Rester productive lors des déplacements ou des réunions en utilisant son smartphone comme clavier pour saisir des données rapidement.
+* •	Simplifier son flux de travail lors de télétravail ou de réunions hors du bureau.
  Comportement :  
-•	Travaille dans une PME en tant qu’assistante administrative, où elle gère des courriels et des documents toute la journée.
-•	Se déplace régulièrement pour des réunions et ne veut pas transporter un ordinateur portable ou un clavier externe.
-•	Cherche des solutions simples et pratiques pour faciliter son travail quotidien, tout en jonglant avec ses responsabilités familiales.
+* •	Travaille dans une PME en tant qu’assistante administrative, où elle gère des courriels et des documents toute la journée.
+* •	Se déplace régulièrement pour des réunions et ne veut pas transporter un ordinateur portable ou un clavier externe.
+* •	Cherche des solutions simples et pratiques pour faciliter son travail quotidien, tout en jonglant avec ses responsabilités familiales.
 Frustrations :  
-•	Difficulté à connecter l’application rapidement lors de déplacements ou de réunions.
-•	Manque de fluidité dans la saisie, créant des erreurs et de l’inconfort.
-•	Trop de paramètres à gérer pour une utilisation simple.
-•	Interface peu intuitive pour une personne non-technique.
+* •	Difficulté à connecter l’application rapidement lors de déplacements ou de réunions.
+* •	Manque de fluidité dans la saisie, créant des erreurs et de l’inconfort.
+* •	Trop de paramètres à gérer pour une utilisation simple.
+* •	Interface peu intuitive pour une personne non-technique.
 
 ### Flux d'utilisation
 ![image](https://github.com/user-attachments/assets/ca2cb1b7-5ff2-4cc4-a426-430d2debd702)
