@@ -59,5 +59,6 @@ Il existe déjà des concurrents et le but ici est de les présenter. En premier
 ![image](https://github.com/user-attachments/assets/7b377ef9-5b1b-4b33-b04a-94a4fc8c9ba3)
 
 ### Prototype fil de fer
-![prototypes](https://github.com/user-attachments/assets/626631c5-9b5c-475c-8c8b-121ee251a2f5)
+![flux_et_croquis](https://github.com/user-attachments/assets/aeb9077e-1b6c-4a6a-b5e0-2deab6945619)
+
 
