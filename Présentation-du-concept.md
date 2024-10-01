@@ -17,14 +17,14 @@ Protopersona 1 : Thomas
 * 	Localisation : Paris, France
 * 	Diplôme : Master en Informatique (École d’ingénieurs)
 * 	Job : Développeur freelance (Fullstack, mobile, et web)
-* 	Famille : Célibataire, vit seul, pas d’enfants
+* 	Famille : Célibataire, vit seul, pas d’enfants  
  Objectifs :  
 * 	Utiliser son smartphone comme clavier pour coder ou prendre des notes rapidement sans avoir accès à un clavier physique.
-* 	Simplifier la connexion entre ses appareils pour être productif même en déplacement.
+* 	Simplifier la connexion entre ses appareils pour être productif même en déplacement.  
  Comportement :  
 * 	Participe souvent à des hackathons et se déplace fréquemment pour des rendez-vous clients.
 * 	Utilise régulièrement des outils techniques pour coder, mais il se retrouve parfois sans clavier physique.
-* 	Aime les solutions technologiques innovantes qui lui permettent de travailler efficacement, même dans des environnements contraignants.
+* 	Aime les solutions technologiques innovantes qui lui permettent de travailler efficacement, même dans des environnements contraignants.  
 Frustrations :  
 * 	Configuration trop complexe à mettre en place.
 * 	Latence entre le clavier virtuel et l'ordinateur, ralentissant son travail.
@@ -38,14 +38,14 @@ Frustrations :
 * 	Localisation : Lyon, France
 * 	Diplôme : BTS Assistant de Gestion PMEPMI
 * 	Job : Assistante administrative dans une PME
-* 	Famille : Mariée, mère de deux enfants (7 et 4 ans)
+* 	Famille : Mariée, mère de deux enfants (7 et 4 ans)  
  Objectifs :  
 * 	Rester productive lors des déplacements ou des réunions en utilisant son smartphone comme clavier pour saisir des données rapidement.
-* 	Simplifier son flux de travail lors de télétravail ou de réunions hors du bureau.
+* 	Simplifier son flux de travail lors de télétravail ou de réunions hors du bureau.  
  Comportement :  
 * 	Travaille dans une PME en tant qu’assistante administrative, où elle gère des courriels et des documents toute la journée.
 * 	Se déplace régulièrement pour des réunions et ne veut pas transporter un ordinateur portable ou un clavier externe.
-* 	Cherche des solutions simples et pratiques pour faciliter son travail quotidien, tout en jonglant avec ses responsabilités familiales.
+* 	Cherche des solutions simples et pratiques pour faciliter son travail quotidien, tout en jonglant avec ses responsabilités familiales.  
 Frustrations :  
 * 	Difficulté à connecter l’application rapidement lors de déplacements ou de réunions.
 * 	Manque de fluidité dans la saisie, créant des erreurs et de l’inconfort.
