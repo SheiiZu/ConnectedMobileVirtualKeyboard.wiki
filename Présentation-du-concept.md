@@ -8,7 +8,7 @@ Le but est de pouvoir proposé un clavier mobile qu'on peut connecté par Blueto
 La principale caractéristique est de fournir un clavier qu'on connecterai par Bluetooth via son téléphone. Il faut donc pouvoir utiliser le Bluetooth pour se connecter à l'appareil que l'on souhaite pour ensuite pouvoir utiliser le clavier. Marge d'évolution, permettre le switch de mode pour fournir en plus du clavier un mode souris permettant de naviguer plus aisément.
 
 ### Existant, concurrence, compétition
-App mobile bricolage / Clavier bluetooth / APP via wifi + nécessite app sur système
+Il existe déjà des concurrents et le but ici est de les présenter. En premier lieu il existe des Applications mobile qui émule le clavier, ces dernières ne sont donc pas reconnu comme clavier par les périphériques sont destinées à la même utilisation que la nôtre (c'est plus du bricolage derrière). Ensuite il existe les Clavier Bluetooth, c'est directement le matériel physique en lui même (mais bon pas pratique d'emporter toujours avec soit un clavier, ça prend beaucoup de place). Et enfin il existe également des applications qui font des claviers reconnu par tous les périphériques mais qui nécessite que les 2 appareils soient sur le même réseau wifi, mais qui donc nécessite une connexion internet qui n'est pas toujours présente contrairement au Bluetooth.
 
 ### Public cible
 Protopersona 1 : Thomas  
